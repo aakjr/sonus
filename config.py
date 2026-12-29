@@ -67,7 +67,7 @@ GUARD_DURATION = 0.1
 
 SYNC_BYTES = bytes.fromhex("D3917A5C")
 
-SYMBOL_DURATION = 0.1
+SYMBOL_DURATION = 0.2
 
 
 # ==========================================
@@ -77,7 +77,7 @@ SYMBOL_DURATION = 0.1
 MIN_TONE_CONFIDENCE = 0.25
 
 # Audio processing block duration
-BLOCK_DURATION = 0.02
+BLOCK_DURATION = 0.01
 
 
 # ==========================================
