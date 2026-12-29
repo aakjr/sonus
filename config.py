@@ -12,7 +12,7 @@ AMPLITUDE = 1
 # MODULATION
 # ==========================================
 
-BITS_PER_SYMBOL = 8
+BITS_PER_SYMBOL = 5
 SYMBOL_COUNT = 2 ** BITS_PER_SYMBOL
 
 if not 1 <= BITS_PER_SYMBOL <= 8:
