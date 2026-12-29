@@ -1,4 +1,3 @@
-cat > scripts/setup_linux.sh <<'EOF'
 #!/usr/bin/env bash
 set -euo pipefail
 
@@ -54,6 +53,3 @@ echo "[*] Installing Python dependencies..."
 .venv/bin/python -m pip install -r requirements.txt
 
 echo "[+] Linux setup finished."
-EOF
-
-chmod +x scripts/setup_linux.sh
