@@ -37,16 +37,39 @@ if ! pm path com.termux.api >/dev/null 2>&1; then
     exit 1
 fi
 
-echo "[+] Termux:API Android app detected."
 
-echo "[*] Checking microphone access..."
+echo "[*] Checking Termux:API availability..."
 
-if ! termux-microphone-record -d 1 -f "$ROOT_DIR/.mic-test.wav"; then
+if ! command -v termux-microphone-record >/dev/null 2>&1; then
     echo
-    echo "[!] Microphone access failed."
-    echo "    Check Termux microphone permissions in Android Settings."
+    echo "[!] Termux:API backend is unavailable."
+    echo "Install the official Android companion app:"
+    echo "$API_URL"
     exit 1
 fi
+
+if ! pm path com.termux.api >/dev/null 2>&1; then
+    echo
+    echo "[!] Termux:API Android app is not installed."
+    echo "Install it from:"
+    echo "$API_URL"
+    exit 1
+fi
+
+echo "[+] Termux:API detected."
+
+echo "[*] Requesting microphone permission..."
+
+MIC_OUTPUT="$(
+    termux-microphone-record -d 3 -f "$ROOT_DIR/.mic-test.wav" 2>&1
+)" || {
+    echo "$MIC_OUTPUT"
+
+    echo
+    echo "[!] Microphone permission or recording failed."
+    echo "Grant microphone access to Termux in Android Settings."
+    exit 1
+}
 
 rm -f "$ROOT_DIR/.mic-test.wav"
 
