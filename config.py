@@ -77,7 +77,7 @@ SYMBOL_DURATION = 0.1
 MIN_TONE_CONFIDENCE = 0.25
 
 # Audio processing block duration
-BLOCK_DURATION = 0.01
+BLOCK_DURATION = 0.02
 
 
 # ==========================================
