@@ -1,4 +1,3 @@
-cat > diagnose.py <<'EOF'
 import numpy as np
 import sounddevice as sd
 
@@ -55,4 +54,3 @@ for index in indices:
     )
 
 print("\n[+] Diagnostics complete.")
-EOF
