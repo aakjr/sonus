@@ -13,7 +13,6 @@ pkg install -y python python-numpy portaudio
 
 echo "[*] Installing Python dependencies..."
 
-python -m pip install --upgrade pip
 python -m pip install sounddevice
 
 echo "[+] Termux setup finished."
