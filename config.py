@@ -23,8 +23,8 @@ if not 1 <= BITS_PER_SYMBOL <= 8:
 # FREQUENCY GENERATION
 # ==========================================
 
-START_FREQUENCY = 400
-FREQUENCY_SPACING = 50
+START_FREQUENCY = 19000
+FREQUENCY_SPACING = 20
 
 if START_FREQUENCY <= 0 or FREQUENCY_SPACING <= 0:
     raise ValueError("Frequencies and spacing must be positive")
