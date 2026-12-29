@@ -62,7 +62,7 @@ if PREAMBLE_FREQ == END_FREQ:
 # ==========================================
 
 PREAMBLE_DURATION = 0.5
-END_DURATION = 0.25
+END_DURATION = 0.5
 GUARD_DURATION = 0.1
 
 SYNC_BYTES = bytes.fromhex("D3917A5C")
