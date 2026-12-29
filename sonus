@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$ROOT_DIR"
+
+if [ -x "$ROOT_DIR/.venv/bin/python" ]; then
+    PYTHON="$ROOT_DIR/.venv/bin/python"
+else
+    PYTHON="$(command -v python3 || command -v python)"
+fi
+
+if [ -z "$PYTHON" ]; then
+    echo "[!] Python not found. Run ./setup.sh first."
+    exit 1
+fi
+
+exec "$PYTHON" main.py "$@"
