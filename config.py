@@ -5,7 +5,7 @@
 # Audio
 SAMPLE_RATE = 48000
 CHANNELS = 1
-AMPLITUDE = 1
+AMPLITUDE = 0.5
 
 
 # ==========================================
