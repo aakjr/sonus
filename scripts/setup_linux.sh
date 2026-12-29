@@ -9,8 +9,10 @@ run_root() {
     if [ "$EUID" -eq 0 ]; then
         "$@"
     elif command -v doas >/dev/null 2>&1; then
+        echo "[*] Administrator permission required (doas)."
         doas "$@"
     elif command -v sudo >/dev/null 2>&1; then
+        echo "[*] Administrator permission required (sudo)."
         sudo "$@"
     else
         echo "[!] Neither doas nor sudo was found."
