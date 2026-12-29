@@ -5,7 +5,7 @@
 # Audio
 SAMPLE_RATE = 48000
 CHANNELS = 1
-AMPLITUDE = 0.2
+AMPLITUDE = 1
 
 
 # ==========================================
@@ -61,13 +61,13 @@ if PREAMBLE_FREQ == END_FREQ:
 # PROTOCOL
 # ==========================================
 
-PREAMBLE_DURATION = 0.8
-END_DURATION = 0.4
+PREAMBLE_DURATION = 0.5
+END_DURATION = 0.25
 GUARD_DURATION = 0.1
 
 SYNC_BYTES = bytes.fromhex("D3917A5C")
 
-SYMBOL_DURATION = 0.1
+SYMBOL_DURATION = 0.05
 
 
 # ==========================================
