@@ -12,7 +12,7 @@ AMPLITUDE = 1
 # MODULATION
 # ==========================================
 
-BITS_PER_SYMBOL = 4
+BITS_PER_SYMBOL = 8
 SYMBOL_COUNT = 2 ** BITS_PER_SYMBOL
 
 if not 1 <= BITS_PER_SYMBOL <= 8:
@@ -23,7 +23,7 @@ if not 1 <= BITS_PER_SYMBOL <= 8:
 # FREQUENCY GENERATION
 # ==========================================
 
-START_FREQUENCY = 300
+START_FREQUENCY = 400
 FREQUENCY_SPACING = 30
 
 if START_FREQUENCY <= 0 or FREQUENCY_SPACING <= 0:
