@@ -67,7 +67,7 @@ GUARD_DURATION = 0.1
 
 SYNC_BYTES = bytes.fromhex("D3917A5C")
 
-SYMBOL_DURATION = 0.1
+SYMBOL_DURATION = 0.2
 
 
 # ==========================================
