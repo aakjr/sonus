@@ -9,7 +9,7 @@ cd "$ROOT_DIR"
 echo "[*] Updating Termux packages..."
 
 pkg update -y
-pkg install -y python python-numpy python-cffi portaudio
+pkg install -y python python-numpy portaudio
 
 echo "[*] Installing Python dependencies..."
 
