@@ -12,7 +12,7 @@ AMPLITUDE = 1
 # MODULATION
 # ==========================================
 
-BITS_PER_SYMBOL = 5
+BITS_PER_SYMBOL = 4
 SYMBOL_COUNT = 2 ** BITS_PER_SYMBOL
 
 if not 1 <= BITS_PER_SYMBOL <= 8:
@@ -24,7 +24,7 @@ if not 1 <= BITS_PER_SYMBOL <= 8:
 # ==========================================
 
 START_FREQUENCY = 400
-FREQUENCY_SPACING = 30
+FREQUENCY_SPACING = 50
 
 if START_FREQUENCY <= 0 or FREQUENCY_SPACING <= 0:
     raise ValueError("Frequencies and spacing must be positive")
@@ -67,7 +67,7 @@ GUARD_DURATION = 0.1
 
 SYNC_BYTES = bytes.fromhex("D3917A5C")
 
-SYMBOL_DURATION = 0.2
+SYMBOL_DURATION = 0.5
 
 
 # ==========================================
